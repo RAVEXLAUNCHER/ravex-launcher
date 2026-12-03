@@ -1,0 +1,117 @@
+{
+  "brand": {
+    "discord": "https://discord.gg/MTBv3zHTCT",
+    "logo": "https://raw.githubusercontent.com/RAVEXLAUNCHER/ravex-launcher/main/assets/file_0000000010c48243903dae42b1dd5dd8-35984.png",
+    "name": "RAVEX ",
+    "tagline": "Launcher",
+    "website": ""
+  },
+  "games": [
+    {
+      "cover": "https://raw.githubusercontent.com/RAVEXLAUNCHER/ravex-launcher/main/assets/hrxkciub_bvwhcaohjihlpnwc34fdd7vtgtrzjdvikkdkjpw-ynx_dxx7e8wqgb2ztmgph7dueanftjnt-fjlpu-bw1oxchs9_mnyhtjo8mzlonz4mbobbtklweb7zbftff1iu5_ou0e_fksjdkq_vjhhr7fsqcwqqozdqvqvdb_ka03c6oupgljy-z-a0vv-12505.png",
+      "description": "",
+      "downloadUrl": "",
+      "featured": false,
+      "genres": [],
+      "id": "new-game-6ith",
+      "tagline": "",
+      "title": "GRAND THEFT AUTO VI",
+      "type": "download",
+      "version": ""
+    },
+    {
+      "cover": "https://raw.githubusercontent.com/RAVEXLAUNCHER/ravex-launcher/main/assets/red-dead-redemption-2-logo-3781.png",
+      "genres": [],
+      "id": "new-game-e5ye",
+      "tagline": "",
+      "title": "RED DEAD REDEMPTION 2",
+      "type": "download",
+      "version": ""
+    },
+    {
+      "cover": "https://raw.githubusercontent.com/RAVEXLAUNCHER/ravex-launcher/main/assets/gta-5-cheat-service-data-breach-82503.png",
+      "featured": false,
+      "genres": [],
+      "id": "new-game-59uy",
+      "tagline": "",
+      "title": "GRAND THEFT AUTO V",
+      "type": "download",
+      "version": ""
+    },
+    {
+      "cover": "https://raw.githubusercontent.com/RAVEXLAUNCHER/ravex-launcher/main/assets/images-12362.png",
+      "genres": [],
+      "id": "new-game-sv72",
+      "tagline": "",
+      "title": "RED DEAD REDEMPTION",
+      "type": "download",
+      "version": ""
+    },
+    {
+      "cover": "https://raw.githubusercontent.com/RAVEXLAUNCHER/ravex-launcher/main/assets/d5daxxe-c34e6259-2f3a-4fc0-b617-3b7520ac86e1-69658.png",
+      "downloadUrl": "",
+      "genres": [],
+      "id": "new-game-cxkj",
+      "tagline": "",
+      "title": "GRAND THEFT AUTO IV",
+      "type": "download",
+      "version": ""
+    },
+    {
+      "cover": "https://raw.githubusercontent.com/RAVEXLAUNCHER/ravex-launcher/main/assets/bully_ndd7rdr-57860.png",
+      "genres": [],
+      "id": "new-game-sv37",
+      "tagline": "",
+      "title": "BULLY",
+      "type": "download",
+      "version": ""
+    },
+    {
+      "cover": "https://raw.githubusercontent.com/RAVEXLAUNCHER/ravex-launcher/main/assets/gta-san-andreass-original-pc-version-can-now-be-beaten-in-v0-fqnx34lukawpnxch-8a4-iz-ab8hmy3aee7vjd5todm-22253.png",
+      "downloadUrl": "",
+      "entry": "",
+      "genres": [],
+      "id": "new-game-yo3r",
+      "tagline": "",
+      "title": "GRAND THEFT AUTO SAN ANDREAS",
+      "type": "download",
+      "version": ""
+    },
+    {
+      "cover": "https://raw.githubusercontent.com/RAVEXLAUNCHER/ravex-launcher/main/assets/images-29766.png",
+      "genres": [],
+      "id": "new-game-i4mo",
+      "tagline": "",
+      "title": "RED DEAD REVOLVER",
+      "type": "download",
+      "version": ""
+    },
+    {
+      "cover": "https://raw.githubusercontent.com/RAVEXLAUNCHER/ravex-launcher/main/assets/f0e4eedd8cf3cf4ec84771e3461d6510-28089.jpg",
+      "genres": [],
+      "id": "new-game-op10",
+      "tagline": "",
+      "title": "GRAND THEFT AUTO VICE CITY",
+      "type": "download",
+      "version": ""
+    },
+    {
+      "cover": "https://raw.githubusercontent.com/RAVEXLAUNCHER/ravex-launcher/main/assets/gta3-logo-13528.png",
+      "genres": [],
+      "id": "new-game-et8g",
+      "tagline": "",
+      "title": "GRAND THEFT AUTO III",
+      "type": "download",
+      "version": ""
+    }
+  ],
+  "minimizeOnPlay": false,
+  "news": [],
+  "remoteConfig": "https://raw.githubusercontent.com/RAVEXLAUNCHER/ravex-launcher/main/launcher.json",
+  "studio": false,
+  "theme": {
+    "accent": "#ff0000",
+    "accent2": "#9900ff",
+    "background": "#000000"
+  }
+}
